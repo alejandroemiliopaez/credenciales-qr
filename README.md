@@ -1,5 +1,13 @@
 # Credenciales QR | v7.1-public (revisión preliminar)
 
+**Self-hosted QR Credential Management — public preview**
+
+A PHP web application for employee credential administration and online QR validity verification. Includes CSV import, PNG generation, selected-credential printing/PDF, temporary blocks, role-based accounts and privacy-conscious verification. **Preliminary release:** test with synthetic data; PHP/Apache integration and security review remain pending.
+
+**[Download application ZIP](https://github.com/alejandroemiliopaez/credenciales-qr/releases/download/v7.1-public/Credenciales-QR-v7.1-public.zip)** · [Release notes](https://github.com/alejandroemiliopaez/credenciales-qr/releases/tag/v7.1-public) · [English](MANUAL.en.md) · [Español](MANUAL.es.md) · [Français](MANUEL.fr.md)
+
+Report issues using fictional records only. Do not publish employee data, QR tokens, pictures or operational credentials.
+
 Sistema web en PHP para administrar credenciales y verificar su vigencia mediante QR con identificadores aleatorios. Revisión de la distribución histórica v7 recuperada; **no es una copia certificada de la instalación productiva**. El código y los manuales no contienen un padrón real, fotografías, contraseñas ni tokens de credenciales reales.
 
 ## Manuales / Manuals / Manuels
